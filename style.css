@@ -783,4 +783,9 @@ footer {
     .review-grid { grid-template-columns: 1fr; }
 
     .footer-top { flex-direction: column; gap: 3rem; }
+}/* Fallback: ensure sections are visible if JS observer doesn't fire */
+.home-content, .about-img, .about-content,
+.product-card, .review-card, .contact-info, .contact-form {
+    opacity: 1 !important;
+    transform: none !important;
 }

@@ -1,4 +1,4 @@
-// ── Emoji cursor (SVG method — canvas data URLs are blocked by browsers)
+// ── Emoji cursor
 const emoji = '🌸';
 const size = 32;
 const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${size}' height='${size}'>
@@ -35,44 +35,42 @@ const revealEls = document.querySelectorAll(
     '.product-card, .review-card, .contact-info, .contact-form'
 );
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-        }
+// Only animate if IntersectionObserver is supported AND page is in a real browser context
+const canAnimate = 'IntersectionObserver' in window;
+
+if (canAnimate) {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'none';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+
+    revealEls.forEach((el, i) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(3rem)';
+        el.style.transition = `opacity .6s ease ${i * 0.07}s, transform .6s ease ${i * 0.07}s`;
+        observer.observe(el);
     });
-}, { threshold: 0.12 });
 
-revealEls.forEach((el, i) => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(3rem)';
-    el.style.transition = `opacity .6s ease ${i * 0.07}s, transform .6s ease ${i * 0.07}s`;
-    observer.observe(el);
-});
+    // Immediately reveal anything already in view on load
+    window.addEventListener('load', () => {
+        revealEls.forEach(el => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight) {
+                el.style.opacity = '1';
+                el.style.transform = 'none';
+            }
+        });
+    });
 
-document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.visible').forEach(el => {
+} else {
+    // Fallback: just show everything instantly (VS Code preview, older browsers)
+    revealEls.forEach(el => {
         el.style.opacity = '1';
         el.style.transform = 'none';
     });
-});
-
-document.addEventListener('animationend', (e) => {
-    if (e.target.classList.contains('visible')) {
-        e.target.style.opacity = '1';
-        e.target.style.transform = 'none';
-    }
-});
-
-// Trigger reveal for elements already in view on load
-window.addEventListener('load', () => {
-    revealEls.forEach(el => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight) {
-            el.classList.add('visible');
-            el.style.opacity = '1';
-            el.style.transform = 'none';
-        }
-    });
-});
+}
