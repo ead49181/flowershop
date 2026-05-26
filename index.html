@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower. — Fresh Blooms & Arrangements</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- header -->
+    <header>
+        <input type="checkbox" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+
+        <a href="#home" class="logo">flower<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#products">menu</a>
+            <a href="#review">reviews</a>
+            <a href="#contact">contact</a>
+        </nav>
+
+        <div class="icons">
+            <a href="#" class="fas fa-heart" aria-label="Wishlist"></a>
+            <a href="#" class="fas fa-shopping-cart" aria-label="Cart"></a>
+            <a href="#" class="fas fa-user" aria-label="Account"></a>
+        </div>
+    </header>
+
+    <!-- home / hero — hero.jpeg is the full background -->
+    <section class="home" id="home">
+        <div class="home-overlay"></div>
+        <div class="home-content">
+            <p class="home-tagline">fresh from the garden</p>
+            <h1>Beautiful blooms <em>for every moment</em></h1>
+            <p class="home-desc">Handcrafted bouquets and arrangements made with seasonal flowers, delivered with love to your door.</p>
+            <div class="home-btns">
+                <a href="#products" class="btn-primary">shop now</a>
+                <a href="#about" class="btn-ghost">our story</a>
+            </div>
+        </div>
+        <div class="home-badge">est. 2018</div>
+    </section>
+
+    <!-- about -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <div class="about-img-inner"><span>🌿</span></div>
+            <div class="about-stat">
+                <strong>1,200+</strong>
+                <span>happy customers</span>
+            </div>
+        </div>
+        <div class="about-content">
+            <p class="section-label">our story</p>
+            <h2>Grown with care, <em>arranged with love</em></h2>
+            <p>Founded in 2018, Flower. began as a small garden project and blossomed into a beloved local florist. We work directly with local growers to bring you the freshest seasonal blooms, arranged by hand with artisanal care.</p>
+            <p>Every arrangement tells a story — from intimate anniversary bouquets to grand wedding centrepieces. We believe flowers have the power to say what words cannot.</p>
+            <div class="about-features">
+                <div class="feature">
+                    <i class="fas fa-leaf"></i>
+                    <span>100% seasonal & local</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-truck"></i>
+                    <span>Same-day delivery</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-heart"></i>
+                    <span>Handcrafted with love</span>
+                </div>
+            </div>
+            <div class="home-btns" style="margin-top: 3rem;">
+                <a href="#contact" class="btn-primary">get in touch</a>
+                <a href="#products" class="btn-ghost">shop now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- products -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <p class="section-label">our collection</p>
+            <h2>Fresh arrangements <em>for every occasion</em></h2>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-emoji">🌸</div>
+                <div class="product-info">
+                    <h3>Blossom Bundle</h3>
+                    <p>A delicate mix of cherry blossoms and soft pink peonies.</p>
+                    <div class="product-footer">
+                        <span class="price">$32</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card featured">
+                <div class="product-badge">bestseller</div>
+                <div class="product-emoji">💐</div>
+                <div class="product-info">
+                    <h3>Garden Romance</h3>
+                    <p>Roses, lavender, and eucalyptus in a lush, romantic arrangement.</p>
+                    <div class="product-footer">
+                        <span class="price">$54</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🌷</div>
+                <div class="product-info">
+                    <h3>Tulip Grace</h3>
+                    <p>Elegant tulips in a seasonal palette of cream and blush.</p>
+                    <div class="product-footer">
+                        <span class="price">$28</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🌼</div>
+                <div class="product-info">
+                    <h3>Sunshine Meadow</h3>
+                    <p>Cheerful daisies and chamomile for a fresh, countryside feel.</p>
+                    <div class="product-footer">
+                        <span class="price">$24</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🌺</div>
+                <div class="product-info">
+                    <h3>Tropical Kiss</h3>
+                    <p>Hibiscus and birds of paradise for a bold, exotic statement.</p>
+                    <div class="product-footer">
+                        <span class="price">$46</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-emoji">🌹</div>
+                <div class="product-info">
+                    <h3>Classic Roses</h3>
+                    <p>A timeless dozen red roses, forever the perfect gift.</p>
+                    <div class="product-footer">
+                        <span class="price">$60</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- reviews -->
+    <section class="review" id="review">
+        <div class="section-header">
+            <p class="section-label">kind words</p>
+            <h2>What our customers <em>are saying</em></h2>
+        </div>
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"The Garden Romance arrangement arrived perfectly fresh and looked even more beautiful than the photo. My wife was absolutely speechless — best purchase I've made all year."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">JM</div>
+                    <div>
+                        <strong>James M.</strong>
+                        <span>Anniversary bouquet</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card featured-review">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Flower. did our entire wedding. Every centrepiece, every bouquet — it was like walking into a fairytale. I had so many guests ask who did the flowers. Absolutely magical."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">SL</div>
+                    <div>
+                        <strong>Sophie L.</strong>
+                        <span>Wedding florals</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Same-day delivery saved me on my mum's birthday. The Blossom Bundle was stunning and she cried happy tears. This is my go-to flower shop from now on!"</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">RP</div>
+                    <div>
+                        <strong>Rachel P.</strong>
+                        <span>Birthday flowers</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"I ordered the Classic Roses for Valentine's Day and they were absolutely perfect. Fresh, full, and beautifully wrapped. Delivery was right on time too. Highly recommend!"</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">DK</div>
+                    <div>
+                        <strong>Daniel K.</strong>
+                        <span>Valentine's Day roses</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"The Sunshine Meadow bouquet brightened up my whole office. Everyone keeps asking where it's from. The flowers lasted over two weeks — incredible quality for the price."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">AM</div>
+                    <div>
+                        <strong>Aisha M.</strong>
+                        <span>Office arrangement</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"I've ordered four times now and every single arrangement has been stunning. The team clearly put so much love into their work. Flower. is truly one of a kind."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">CW</div>
+                    <div>
+                        <strong>Clara W.</strong>
+                        <span>Repeat customer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact" id="contact">
+        <div class="contact-info">
+            <p class="section-label">get in touch</p>
+            <h2>We'd love to <em>hear from you</em></h2>
+            <p>Whether you're planning a wedding, a special occasion, or just want to brighten someone's day — we're here to help.</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>14 Garden Lane, Bloomsbury</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+1 (555) 012-3456</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>hello@flower.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Mon–Sat, 8am – 7pm</span>
+                </div>
+            </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+                <label for="name">your name</label>
+                <input type="text" id="name" placeholder="e.g. Jane Smith" required>
+            </div>
+            <div class="form-group">
+                <label for="email">email address</label>
+                <input type="email" id="email" placeholder="jane@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="occasion">occasion</label>
+                <select id="occasion">
+                    <option value="">select an occasion</option>
+                    <option>Birthday</option>
+                    <option>Wedding</option>
+                    <option>Anniversary</option>
+                    <option>Just because</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">message</label>
+                <textarea id="message" rows="4" placeholder="Tell us about your order or enquiry…" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">send message <i class="fas fa-paper-plane"></i></button>
+            <p class="form-success" id="form-success">🌸 Thank you! We'll be in touch soon.</p>
+        </form>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="logo">flower<span>.</span></span>
+                <p>Fresh blooms, handcrafted with love and delivered to your door.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>quick links</h4>
+                <a href="#home">home</a>
+                <a href="#about">about</a>
+                <a href="#products">shop</a>
+                <a href="#review">reviews</a>
+                <a href="#contact">contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>help</h4>
+                <a href="#">delivery info</a>
+                <a href="#">care guide</a>
+                <a href="#">returns</a>
+                <a href="#">faq</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Flower. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
